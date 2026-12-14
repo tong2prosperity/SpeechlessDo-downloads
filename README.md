@@ -15,12 +15,22 @@ SpeechlessDo 是一款桌面工具，想让你在遇到日常小麻烦时，少�
 
 ## 下载
 
-当前安装包通过腾讯云 COS 提供。以下链接会下载对应平台的最新安装包：
+国内版安装包通过腾讯云 COS 提供，以下链接会下载对应平台的最新安装包：
 
 - [macOS（Apple 芯片）](https://sdo-release-1306370306.cos.ap-beijing.myqcloud.com/releases/latest/SpeechlessDo_latest_aarch64.dmg)
 - [Windows（x64）](https://sdo-release-1306370306.cos.ap-beijing.myqcloud.com/releases/latest/SpeechlessDo_latest_x86_64-setup.exe)
 
 安装后，按应用内提示完成设置。使用语音输入需要麦克风权限；部分系统操作可能需要辅助功能等权限。
+
+### 海外版 / English edition
+
+海外版（macOS，Apple 芯片）从 GitHub Releases 发布，不经过国内 COS：
+
+- [SpeechlessDo EN 0.8.12](https://github.com/tong2prosperity/SpeechlessDo-downloads/releases/download/v0.8.12-en/SpeechlessDo_EN_0.8.12_aarch64.dmg)
+- [SHA-256 校验和](https://github.com/tong2prosperity/SpeechlessDo-downloads/releases/download/v0.8.12-en/SHA256SUMS.txt)
+- [全部发布文件](https://github.com/tong2prosperity/SpeechlessDo-downloads/releases/tag/v0.8.12-en)
+
+安装包已使用 Developer ID 签名并通过 Apple 公证。Windows 版海外版暂未提供。
 
 ## 了解更多
 
